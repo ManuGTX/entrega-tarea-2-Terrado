@@ -1,8 +1,12 @@
 import { useState } from "react";
-import { Pressable, Text, View } from "react-native";
+import { Pressable, Text, View, ViewStyle } from "react-native";
 
-function Tarjeta(props) { 
-  let tarjetaStyles = { 
+type TarjetaProps = {
+  name: string;
+};
+
+function Tarjeta(props : TarjetaProps) { 
+  let tarjetaStyles : ViewStyle = { 
     width: "80%",
     height: "20%",
     justifyContent: "center", 
@@ -35,8 +39,8 @@ function Tarjeta(props) {
   ); 
 } 
 
-export default function Index() {
-  const containerStyles = {
+export default function Tarjetas() {
+  const containerStyles: ViewStyle = {
     flex: 1,
     justifyContent: "space-evenly",
     alignItems: "center",
